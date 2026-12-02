@@ -62,7 +62,7 @@ Sub UpdateMetrics()
     
     periodSourceColumns = Array( _
         Array("YTD", "T", "AG", "AT"), _
-        Array("MTD", "O", "AB", "AO") _
+        Array("MTD", "P", "AC", "AP") _
     )
     
     
@@ -81,20 +81,19 @@ Sub UpdateMetrics()
     '========================================================
     
     configurations = Array( _
-        Array("YTD", "", "BP", "BQ", "BR"), _
-        Array("MTD", "", "CD", "CE", "CF"), _
-        Array("YTD", "RETAIL", "CR", "CS", "CT"), _
-        Array("MTD", "RETAIL", "DF", "DG", "DH"), _
-        Array("YTD", "B2B", "DT", "DU", "DV"), _
-        Array("MTD", "B2B", "EH", "EI", "EJ"), _
-        Array("YTD", "ONLINE", "EV", "EW", "EX"), _
-        Array("MTD", "ONLINE", "FJ", "FK", "FL"), _
-        Array("YTD", "EXPORT", "FX", "FY", "FZ"), _
-        Array("MTD", "EXPORT", "GL", "GM", "GN"), _
-        Array("YTD", "MT", "GZ", "HA", "HB"), _
-        Array("MTD", "MT", "HO", "HP", "HQ") _
+        Array("YTD", "", "BR", "BS", "BT"), _
+        Array("MTD", "", "CF", "CG", "CH"), _
+        Array("YTD", "RETAIL", "CT", "CU", "CV"), _
+        Array("MTD", "RETAIL", "DH", "DI", "DJ"), _
+        Array("YTD", "B2B", "DV", "DW", "DX"), _
+        Array("MTD", "B2B", "EJ", "EK", "EL"), _
+        Array("YTD", "ONLINE", "EX", "EY", "EZ"), _
+        Array("MTD", "ONLINE", "FL", "FM", "FN"), _
+        Array("YTD", "EXPORT", "FZ", "GA", "GB"), _
+        Array("MTD", "EXPORT", "GN", "GO", "GP"), _
+        Array("YTD", "MT", "HB", "HC", "HD"), _
+        Array("MTD", "MT", "HQ", "HR", "HS") _
     )
-    
     
     On Error GoTo CleanFail
     
